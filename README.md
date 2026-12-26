@@ -1,6 +1,6 @@
-# Özspotçum
+# Spotçum Akhisar
 
-Akhisar'da ikinci el mobilya ve beyaz eşya alım satımı yapan Özspotçum'un tanıtım sitesi. Düz HTML ve CSS; derleme gerekmez.
+Akhisar'da ikinci el mobilya ve beyaz eşya alım satımı yapan Spotçum'un tanıtım sitesi. Düz HTML ve CSS; derleme gerekmez.
 
 ## Sayfalar
 
